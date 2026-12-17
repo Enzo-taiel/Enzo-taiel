@@ -24,10 +24,10 @@ Empecé a programar a los 16 años y desde entonces me mantengo en aprendizaje c
 
 ## Ciberseguridad
 
-- Resolución de máquinas y retos en **HackTheBox** y **TryHackMe**
+- Resolución de máquinas y retos en [HackTheBox](https://app.hackthebox.com/users/1148492) y [TryHackMe](https://tryhackme.com/p/enzotaiel)
 - Intereses principales: análisis de red, enumeración de servicios y análisis de CVEs
 
 ## Contacto
 
 - Disponible para **freelance** y **oportunidades laborales** (Fullstack / Ciberseguridad)
-- LinkedIn / Portfolio: _(agregar)_
+- [LinkedIn](https://www.linkedin.com/in/enzo-taiel-navarro-343049222/) · Portfolio: _(agregar)_
