@@ -30,4 +30,4 @@ Empecé a programar a los 16 años y desde entonces me mantengo en aprendizaje c
 ## Contacto
 
 - Disponible para **freelance** y **oportunidades laborales** (Fullstack / Ciberseguridad)
-- [LinkedIn](https://www.linkedin.com/in/enzo-taiel-navarro-343049222/) · Portfolio: _(agregar)_
+- [LinkedIn](https://www.linkedin.com/in/enzo-taiel-navarro-343049222/) · Portfolio: (https://enzo-portafolio.onrender.com)
